@@ -1,1 +1,1 @@
-# crypto-finance-tracker
+# Crypto-Finance-Tracker
